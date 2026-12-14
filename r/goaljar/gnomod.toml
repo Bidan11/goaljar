@@ -1,0 +1,6 @@
+module = "gno.land/r/demo/goaljar"
+gno = "0.9"
+
+[[replace]]
+  old = "gno.land/p/demo/goaljar"
+  new = "../../p/jar"
